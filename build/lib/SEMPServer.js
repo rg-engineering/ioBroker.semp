@@ -8,6 +8,7 @@ const express_1 = __importDefault(require("express"));
 const xml_js_1 = require("xml-js");
 const base_1 = __importDefault(require("./base"));
 const sempRuntimeValidator_1 = require("./sempRuntimeValidator");
+const usedResources_1 = require("./usedResources");
 class SEMPServer extends base_1.default {
     uuid;
     ipAddress;
@@ -297,6 +298,9 @@ class SEMPServer extends base_1.default {
             this.server = await new Promise((resolve, reject) => {
                 const server = this.app.listen(this.port, () => {
                     this.logDebug("SEMP server listening on " + this.port);
+                    if (this.adapter) {
+                        void (0, usedResources_1.registerUsedResource)(this.adapter, "tcpPort", { port: this.port });
+                    }
                     resolve(server);
                 });
                 server.on("error", (err) => {
