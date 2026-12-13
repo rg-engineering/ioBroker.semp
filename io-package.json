@@ -142,6 +142,7 @@
     "readme": "https://github.com/rg-engineering/ioBroker.semp/blob/master/README.md",
     "loglevel": "info",
     "mode": "daemon",
+    "declareUsedResources": true,
     "type": "energy",
     "compact": true,
     "connectionType": "local",

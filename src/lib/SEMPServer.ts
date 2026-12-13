@@ -17,6 +17,7 @@ import {
 	formatSempValidationIssues,
 	validateSempResponse,
 } from "./sempRuntimeValidator";
+import { registerUsedResource } from "./usedResources";
 
 
 type TimeoutHandle = ReturnType<typeof setTimeout>;
@@ -472,6 +473,9 @@ export default class SEMPServer extends Base {
 			this.server = await new Promise<Server>((resolve, reject) => {
 				const server = this.app.listen(this.port, () => {
 					this.logDebug("SEMP server listening on " + this.port);
+					if (this.adapter) {
+						void registerUsedResource(this.adapter, "tcpPort", { port: this.port });
+					}
 					resolve(server);
 				});
 
