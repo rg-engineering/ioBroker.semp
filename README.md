@@ -84,6 +84,7 @@ The adapter allows you to control a dishwasher or other devices that consume sta
 -->
 ### **WORK IN PROGRESS**
 * (@GermanBluefox) The used SEMP port is reported to js-controller 8, which warns when a port is used twice
+* (René) dependencies updated
 
 ### 2.1.3 (2026-10-11)
 * (René) bug fix for issue #494: correct usage of type and name in CreateObjects
