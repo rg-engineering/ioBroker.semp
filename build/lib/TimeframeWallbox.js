@@ -271,7 +271,7 @@ class TimeframeWallbox extends base_1.default {
         else {
             sMinutes = String(Minutes);
         }
-        let val = sHour + ":" + sMinutes;
+        const val = sHour + ":" + sMinutes;
         let key = "Devices." + this.deviceName + ".TimeFrames." + this.ID + ".TimeOn";
         await this.SetState(key, true, val);
         //=======================================================
@@ -284,7 +284,7 @@ class TimeframeWallbox extends base_1.default {
         //=======================================================
         //val = String(this.MaxEnergy);
         //see issue #492: remaining max energy must be number
-        let nval = this.MaxEnergy;
+        const nval = this.MaxEnergy;
         key = "Devices." + this.deviceName + ".TimeFrames." + this.ID + ".RemainingMaxEnergy";
         await this.SetState(key, true, nval);
     }
