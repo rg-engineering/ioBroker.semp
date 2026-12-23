@@ -1,0 +1,1 @@
+{"version":3,"file":"deviceDefaults.js","sourceRoot":"","sources":["../../src/lib/deviceDefaults.ts"],"names":[],"mappings":";;AAAA,gEAOC;AAPD,SAAgB,0BAA0B,CAAC,MAA0C;IACjF,IAAI,OAAO,MAAM,CAAC,oBAAoB,KAAK,SAAS,EAAE,CAAC;QACnD,OAAO,KAAK,CAAC;IACjB,CAAC;IAED,MAAM,CAAC,oBAAoB,GAAG,KAAK,CAAC;IACpC,OAAO,IAAI,CAAC;AAChB,CAAC"}

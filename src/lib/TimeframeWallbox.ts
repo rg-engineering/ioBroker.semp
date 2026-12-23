@@ -382,10 +382,10 @@ MinPower : number;
 		//=======================================================
 		//val = String(this.MaxEnergy);
 		//see issue #492: remaining max energy must be number
-		val = this.MaxEnergy;
+		let nval = this.MaxEnergy;
 		key = "Devices." + this.deviceName + ".TimeFrames." + this.ID + ".RemainingMaxEnergy";
 
-		await this.SetState(key,  true,  val );
+		await this.SetState(key,  true,  nval );
 	}
 
 	SetMaxChargeTime(state: string) : void {

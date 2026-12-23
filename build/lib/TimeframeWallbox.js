@@ -282,9 +282,11 @@ class TimeframeWallbox extends base_1.default {
         key = "Devices." + this.deviceName + ".TimeFrames." + this.ID + ".UsingExcessEnergy";
         await this.SetState(key, true, isExcessEnergy);
         //=======================================================
-        val = String(this.MaxEnergy);
+        //val = String(this.MaxEnergy);
+        //see issue #492: remaining max energy must be number
+        let nval = this.MaxEnergy;
         key = "Devices." + this.deviceName + ".TimeFrames." + this.ID + ".RemainingMaxEnergy";
-        await this.SetState(key, true, val);
+        await this.SetState(key, true, nval);
     }
     SetMaxChargeTime(state) {
         if (this.WallboxChargeTime != null && this.WallboxChargeTime == 4) {

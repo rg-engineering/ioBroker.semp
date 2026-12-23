@@ -185,6 +185,7 @@ export default function DeviceSettings(props: SettingsProps): React.JSX.Element 
             ID: newId,
             Name: newName,
             IsActive: true,
+            InterruptionsAllowed: false,
             Type: '',
             MeasurementMethod: "Measurement",
             StatusDetectionType: "SeparateOID",

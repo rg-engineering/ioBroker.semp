@@ -44,6 +44,7 @@ exports.Semp = void 0;
 //https://www.iobroker.net/#en/documentation/dev/adapterdev.md
 const utils = __importStar(require("@iobroker/adapter-core"));
 const Gateway_1 = __importDefault(require("./lib/Gateway"));
+const deviceDefaults_1 = require("./lib/deviceDefaults");
 //import { networkInterfaces } from "node:os";
 const uuid_1 = require("uuid");
 class Semp extends utils.Adapter {
@@ -129,6 +130,9 @@ class Semp extends utils.Adapter {
         }
         for (let d = 0; d < this.config.devices.length; d++) {
             const device = this.config.devices[d];
+            if ((0, deviceDefaults_1.ensureInterruptionsAllowed)(device)) {
+                this.log.info("main: defaulting InterruptionsAllowed to false for device " + device.Name);
+            }
             this.log.debug("main: add device " + JSON.stringify(device));
             if (device.IsActive) {
                 await this.gw.addDevice(device);

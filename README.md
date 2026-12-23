@@ -85,6 +85,7 @@ The adapter allows you to control a dishwasher or other devices that consume sta
 
 ### **WORK IN PROGRESS**
 * (René)issue #492: remaining max energy must be type number
+* (copilot) default InterruptionsAllowed to false for new and existing devices (see issue #495)
 
 ### 2.2.0 (2026-12-23)
 * (@GermanBluefox) The used SEMP port is reported to js-controller 8, which warns when a port is used twice

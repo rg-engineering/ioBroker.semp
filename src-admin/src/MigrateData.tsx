@@ -1,6 +1,7 @@
 /* eslint-disable prefer-template */
 /* eslint-disable quote-props */
 /* eslint-disable prettier/prettier */
+import { ensureInterruptionsAllowed } from '../../src/lib/deviceDefaults';
 import type { SempAdapterConfig, SempDevice } from './types';
 
 export default class LegacyMigrator {
@@ -100,6 +101,10 @@ export default class LegacyMigrator {
                 const device = devices[d];
                 if (device === undefined || device === null || typeof device !== 'object') {
                     continue;
+                }
+
+                if (ensureInterruptionsAllowed(device)) {
+                    changed++;
                 }
 
                 // Prüfe auf vorhandenes StatusDetection

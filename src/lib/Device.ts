@@ -2,7 +2,7 @@
 import type { SempDevice, WallboxOIDSettings, iobObject, deviceInfo } from "./types";
 import type Gateway from "./Gateway";
 import Planningrequest from "./Planningrequest";
-
+import { ensureInterruptionsAllowed } from "./deviceDefaults";
 
 import Base from "./base";
 
@@ -108,6 +108,9 @@ export default class Device extends Base {
 
 		this.Gateway = gateway;
 		this.device = device;
+		if (ensureInterruptionsAllowed(this.device)) {
+			this.logInfo("InterruptionsAllowed is missing or invalid; defaulting to false");
+		}
 
 		this.deviceInfo = null;
 		this.deviceStatus = null;

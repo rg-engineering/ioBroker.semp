@@ -8,6 +8,7 @@
 
 import * as utils from "@iobroker/adapter-core";
 import Gateway from "./lib/Gateway";
+import { ensureInterruptionsAllowed } from "./lib/deviceDefaults";
 //import { networkInterfaces } from "node:os";
 
 import { v4 as uuidv4 } from "uuid";
@@ -118,6 +119,9 @@ export class Semp extends utils.Adapter {
 		for (let d = 0; d < this.config.devices.length; d++) {
 
 			const device = this.config.devices[d];
+			if (ensureInterruptionsAllowed(device)) {
+				this.log.info("main: defaulting InterruptionsAllowed to false for device " + device.Name);
+			}
 
 			this.log.debug("main: add device " + JSON.stringify(device));
 

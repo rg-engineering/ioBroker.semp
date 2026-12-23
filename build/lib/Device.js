@@ -4,6 +4,7 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
 };
 Object.defineProperty(exports, "__esModule", { value: true });
 const Planningrequest_1 = __importDefault(require("./Planningrequest"));
+const deviceDefaults_1 = require("./deviceDefaults");
 const base_1 = __importDefault(require("./base"));
 class Device extends base_1.default {
     states = {
@@ -69,6 +70,9 @@ class Device extends base_1.default {
         super(gateway.adapter, 0, device.Name);
         this.Gateway = gateway;
         this.device = device;
+        if ((0, deviceDefaults_1.ensureInterruptionsAllowed)(this.device)) {
+            this.logInfo("InterruptionsAllowed is missing or invalid; defaulting to false");
+        }
         this.deviceInfo = null;
         this.deviceStatus = null;
         this.EnergyData = {
