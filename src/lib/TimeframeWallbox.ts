@@ -380,8 +380,9 @@ MinPower : number;
 		await this.SetState(key,  true, isExcessEnergy );
 
 		//=======================================================
-		val = String(this.MaxEnergy);
-
+		//val = String(this.MaxEnergy);
+		//see issue #492: remaining max energy must be number
+		val = this.MaxEnergy;
 		key = "Devices." + this.deviceName + ".TimeFrames." + this.ID + ".RemainingMaxEnergy";
 
 		await this.SetState(key,  true,  val );
