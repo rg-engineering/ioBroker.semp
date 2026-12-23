@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "semp",
-    "version": "2.2.0",
+    "version": "2.2.1",
     "news": {
+      "2.2.1": {
+        "en": "issue #492: remaining max energy must be type number\ndefault InterruptionsAllowed to false for new and existing devices (see issue #495)",
+        "de": "Problem #492: Reststrom muss Typnummer sein\nStandard InterruptionsAllowed auf False für neue und alte Geräte (siehe Ausgabe #495)",
+        "ru": "проблема #492: оставшаяся максимальная энергия должна соответствовать номеру типа\nПрерывания по умолчанию: разрешено значение false для новых и существующих устройств (см. выпуск #495)",
+        "pt": "problema #492: a energia máxima restante deve ser do tipo\ninterrupções padrão False em dispositivos novos e existentes (veja a edição #495)",
+        "nl": "Probleem #492: de resterende maximale energie moet het typenummer zijn\nstandaardonderbrekingenAllowed to false voor nieuwe en bestaande apparaten (zie probleem #495)",
+        "fr": "numéro #492 : l'énergie maximale restante doit être de type\ndefault InterruptionsAllowed sur false pour les appareils neufs et existants (voir numéro #495)",
+        "it": "problema #492: energia max residua deve essere tipo\nInterruptionsAllowed a false per dispositivi nuovi ed esistenti (vedi #495)",
+        "es": "número #492: La energía máxima restante debe ser de tipo\ndefault interruptionsAllowed to false para dispositivos nuevos y existentes (consulte el número #495)",
+        "pl": "problem #492: pozostała maksymalna energia musi być numerem typu\ndomyślne przerywanieZmieniono wartość false dla nowych i istniejących urządzeń (patrz problem #495)",
+        "uk": "Проблема #492: залишкова максимальна енергія повинна бути номером типу\nтипові переривання Визначено значення false для нових і існуючих пристроїв (див. випуск #495)",
+        "zh-cn": "问题 #492: 剩余的最大能量必须是类型数字\n默认中断允许在新设备和现有设备上设置为 false（参见问题 #495）"
+      },
       "2.2.0": {
         "en": "The used SEMP port is reported to js-controller 8, which warns when a port is used twice\ndependencies updated\nimproved admin theme contrast, scrollbars, tab layout, and OID selector button styling",
         "de": "JS-Controller 8 meldet den SEMP-Port, der warnt, wenn er zweimal benutzt wird\nAbhängigkeiten aktualisiert\nVerbesserter Kontrast, Scrollbars, Tab-Layout und OID-Wähltasten",
@@ -80,19 +93,6 @@
         "pl": "bug fix for issue # 445: planowanie wniosków poprawionych",
         "uk": "виправлення помилок для випуску #445: планування запитів, виправлених",
         "zh-cn": "第445期的错误修正: 规划请求得到纠正"
-      },
-      "2.0.9": {
-        "en": "bug fix in admin, see issue #442: time settings in energy request corrected",
-        "de": "fehlerbehebung in admin, siehe ausgabe #442: zeiteinstellungen in energieanfrage korrigiert",
-        "ru": "исправление ошибок в администраторе, см. выпуск #442: временные настройки запроса энергии исправлены",
-        "pt": "correção de bug no administrador, veja problema #442: configurações de tempo na solicitação de energia corrigida",
-        "nl": "bug fix in admin, zie probleem #442: tijdinstellingen in energieverzoek gecorrigeerd",
-        "fr": "correction du bug dans l'admin, voir le problème #442 : correction des paramètres de temps dans la demande d'énergie",
-        "it": "bug fix in admin, vedi numero #442: le impostazioni del tempo nella richiesta di energia corretti",
-        "es": "bug fix in admin, ver número #442: configuración del tiempo en la solicitud de energía corregida",
-        "pl": "błąd naprawić w admin, patrz numer # 442: ustawienia czasu w żądaniu energii poprawione",
-        "uk": "виправлення помилок в адміні, див. питання #442: налаштування часу в енергетичному запиту виправлено",
-        "zh-cn": "管理器中的错误修复, 参见问题442: 能量请求中的时间设置更正"
       }
     },
     "titleLang": {
