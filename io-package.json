@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "semp",
-    "version": "2.1.3",
+    "version": "2.2.0",
     "news": {
+      "2.2.0": {
+        "en": "The used SEMP port is reported to js-controller 8, which warns when a port is used twice\ndependencies updated\nimproved admin theme contrast, scrollbars, tab layout, and OID selector button styling",
+        "de": "JS-Controller 8 meldet den SEMP-Port, der warnt, wenn er zweimal benutzt wird\nAbhängigkeiten aktualisiert\nVerbesserter Kontrast, Scrollbars, Tab-Layout und OID-Wähltasten",
+        "ru": "Об используемом порте SEMP сообщается в js-controller 8, который предупреждает, если порт используется дважды\nзависимости обновлены\nулучшенный контраст тем администратора, полосы прокрутки, макет вкладок и стиль кнопок селектора OID",
+        "pt": "A porta SEMP usada é relatada ao js-controller 8, que avisa quando usada duas vezes\ndependências atualizadas\nmelhor contraste do tema de administração, barras de rolagem, tabulação e seletor de OID",
+        "nl": "De gebruikte SEMP-poort wordt gerapporteerd aan js-controller 8, die waarschuwt wanneer een poort twee keer wordt gebruikt\nafhankelijkheden bijgewerkt\nverbeterd contrast van het beheerdersthema, de schuifbalken, de tabindeling en de stijl van de OID-selectieknoppen",
+        "fr": "Le port SEMP utilisé est signalé à js-controller 8, qui avertit en cas de double utilisation\ndépendances mises à jour\ncontraste du thème d'administration, barres de défilement, mise en page des onglets et style des boutons OID",
+        "it": "La porta SEMP usata viene segnalata a js-controller 8, che avvisa due volte\ndipendenze aggiornate\ncontrasto del tema admin, barre di scorrimento, layout delle schede e OID migliorati",
+        "es": "El puerto SEMP utilizado se envía al js-controller 8, que avisa cuando un puerto se usa dos veces\ndependencias actualizadas\nmejora del contraste del tema de administración, las barras de desplazamiento, el diseño de pestañas y el selector",
+        "pl": "Używany port SEMP jest zgłaszany do js-controller 8, który ostrzega, gdy port jest używany dwukrotnie\naktualizacja zależności\nulepszony kontrast motywu administratora, paski przewijania, układ kart i styl przycisku selektora OID",
+        "uk": "Використовуваний порт SEMP повідомляється на js-controller 8, який попереджає, коли порт використовується двічі\nзалежності оновлені\nпокращений контраст теми адміністратора, смуги прокрутки, макет вкладок та стиль кнопок вибору OID",
+        "zh-cn": "将使用的 SEMP 端口报告给 js-controller 8，当一个端口被使用两次时，它会发出警告\n依赖关系已更新\n改进了管理主题对比度、滚动条、选项卡布局和 OID 选择器按钮样式"
+      },
       "2.1.3": {
         "en": "bug fix for issue #494: correct usage of type and name in CreateObjects",
         "de": "Bugfix für Problem #494: Typ und Name in CreateObjects korrekt",
@@ -69,19 +82,6 @@
         "zh-cn": "第445期的错误修正: 规划请求得到纠正"
       },
       "2.0.9": {
-        "en": "bug fix in admin, see issue #442: time settings in energy request corrected",
-        "de": "fehlerbehebung in admin, siehe ausgabe #442: zeiteinstellungen in energieanfrage korrigiert",
-        "ru": "исправление ошибок в администраторе, см. выпуск #442: временные настройки запроса энергии исправлены",
-        "pt": "correção de bug no administrador, veja problema #442: configurações de tempo na solicitação de energia corrigida",
-        "nl": "bug fix in admin, zie probleem #442: tijdinstellingen in energieverzoek gecorrigeerd",
-        "fr": "correction du bug dans l'admin, voir le problème #442 : correction des paramètres de temps dans la demande d'énergie",
-        "it": "bug fix in admin, vedi numero #442: le impostazioni del tempo nella richiesta di energia corretti",
-        "es": "bug fix in admin, ver número #442: configuración del tiempo en la solicitud de energía corregida",
-        "pl": "błąd naprawić w admin, patrz numer # 442: ustawienia czasu w żądaniu energii poprawione",
-        "uk": "виправлення помилок в адміні, див. питання #442: налаштування часу в енергетичному запиту виправлено",
-        "zh-cn": "管理器中的错误修复, 参见问题442: 能量请求中的时间设置更正"
-      },
-      "2.0.8": {
         "en": "bug fix in admin, see issue #442: time settings in energy request corrected",
         "de": "fehlerbehebung in admin, siehe ausgabe #442: zeiteinstellungen in energieanfrage korrigiert",
         "ru": "исправление ошибок в администраторе, см. выпуск #442: временные настройки запроса энергии исправлены",

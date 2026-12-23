@@ -1,4 +1,9 @@
 # Older changes
+## 2.0.10 (2026-04-21)
+* (René) bug fix for issue #445: planning requests corrected
+
+
+
 ## 2.0.9 (2026-04-13)
 * (René) bug fix in admin, see issue #442: time settings in energy request corrected
 

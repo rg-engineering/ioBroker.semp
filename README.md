@@ -82,7 +82,7 @@ The adapter allows you to control a dishwasher or other devices that consume sta
   Placeholder for the next version (at the beginning of the line):
   ### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 2.2.0 (2026-12-23)
 * (@GermanBluefox) The used SEMP port is reported to js-controller 8, which warns when a port is used twice
 * (René) dependencies updated
 * (copilot) improved admin theme contrast, scrollbars, tab layout, and OID selector button styling
@@ -102,10 +102,6 @@ The adapter allows you to control a dishwasher or other devices that consume sta
 
 ### 2.0.12 (2026-04-24)
 * (René) bug fix for issue #451: device base ID is editable now
-
-### 2.0.10 (2026-04-21)
-* (René) bug fix for issue #445: planning requests corrected
-
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 
