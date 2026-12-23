@@ -1523,7 +1523,7 @@ class Device extends base_1.default {
             return;
         }
         const state = this.checkStateTypebased(this.device.WallboxOID.DeviceOIDPlugConnected, value);
-        this.logInfo(this.device.Name + " wallbox plug connected " + state);
+        //this.logInfo(this.device.Name + " wallbox plug connected " + state);
         //set timeframe and request
         if (this.planningrequest != null) {
             this.planningrequest.SetPlugConnected(state);
@@ -1534,17 +1534,21 @@ class Device extends base_1.default {
                 clearTimeout(this.DisconnectTimerID);
                 this.DisconnectTimerID = null;
             }
-            this.isConnected = true;
-            //2023-03-11 added to inform SHM that device can be controlled because it's connected
-            this.deviceStatus.EMSignalsAccepted = true;
-            this.EnergyData.lastTimestamp = -99;
-            this.EnergyData.SumEnergy = 0;
-            this.EnergyData.lastValue = 0;
-            await this.GetEnergy4Wallbox();
-            await this.GetMaxChargTime();
+            if (!this.isConnected) {
+                this.logInfo(this.device.Name + " wallbox plug connected " + state);
+                this.isConnected = true;
+                //2023-03-11 added to inform SHM that device can be controlled because it's connected
+                this.deviceStatus.EMSignalsAccepted = true;
+                this.EnergyData.lastTimestamp = -99;
+                this.EnergyData.SumEnergy = 0;
+                this.EnergyData.lastValue = 0;
+                await this.GetEnergy4Wallbox();
+                await this.GetMaxChargTime();
+            }
         }
         else {
             if (this.isConnected) {
+                this.logInfo(this.device.Name + " wallbox plug connected " + state);
                 this.DisconnectTimerID = setTimeout(this.SetDisconnected.bind(this), 60 * 1000);
                 this.logDebug("start disconnect - timer");
             }

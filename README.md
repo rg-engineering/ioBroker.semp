@@ -82,8 +82,12 @@ The adapter allows you to control a dishwasher or other devices that consume sta
   Placeholder for the next version (at the beginning of the line):
   ### **WORK IN PROGRESS**
 -->
+
+### **WORK IN PROGRESS**
+* (René) issue #579: logging behavior for wallbox plug connected state changed
+
 ### 2.2.2 (2026-12-23)
-* (René)issue #492: remaining max energy must be type number
+* (René) issue #492: remaining max energy must be type number
 * (copilot) default InterruptionsAllowed to false for new and existing devices (see issue #495)
 
 ### 2.2.0 (2026-12-23)
