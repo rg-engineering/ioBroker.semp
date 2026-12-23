@@ -82,7 +82,7 @@ The adapter allows you to control a dishwasher or other devices that consume sta
   Placeholder for the next version (at the beginning of the line):
   ### **WORK IN PROGRESS**
 -->
-### 2.2.1 (2026-12-23)
+### **WORK IN PROGRESS**
 * (René)issue #492: remaining max energy must be type number
 * (copilot) default InterruptionsAllowed to false for new and existing devices (see issue #495)
 

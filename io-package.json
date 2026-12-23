@@ -3,7 +3,7 @@
     "name": "semp",
     "version": "2.2.1",
     "news": {
-      "2.2.1": {
+      "2.2.2": {
         "en": "issue #492: remaining max energy must be type number\ndefault InterruptionsAllowed to false for new and existing devices (see issue #495)",
         "de": "Problem #492: Reststrom muss Typnummer sein\nStandard InterruptionsAllowed auf False für neue und alte Geräte (siehe Ausgabe #495)",
         "ru": "проблема #492: оставшаяся максимальная энергия должна соответствовать номеру типа\nПрерывания по умолчанию: разрешено значение false для новых и существующих устройств (см. выпуск #495)",
