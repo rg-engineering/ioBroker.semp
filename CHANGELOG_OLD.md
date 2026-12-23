@@ -2,7 +2,6 @@
 ## 2.0.12 (2026-04-24)
 * (René) bug fix for issue #451: device base ID is editable now
 
-
 ## 2.0.10 (2026-04-21)
 * (René) bug fix for issue #445: planning requests corrected
 

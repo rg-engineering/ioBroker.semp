@@ -82,7 +82,7 @@ The adapter allows you to control a dishwasher or other devices that consume sta
   Placeholder for the next version (at the beginning of the line):
   ### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 2.2.2 (2026-12-23)
 * (René)issue #492: remaining max energy must be type number
 * (copilot) default InterruptionsAllowed to false for new and existing devices (see issue #495)
 
@@ -103,6 +103,7 @@ The adapter allows you to control a dishwasher or other devices that consume sta
 * (René) added some additional verification checks for DeviceId and others 
 * (copilot) Adapter requires node.js >= 22 now
 * (René) dependencies updated
+
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 
