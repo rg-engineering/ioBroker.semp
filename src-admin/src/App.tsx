@@ -4,7 +4,7 @@
 import React from 'react';
 import { ThemeProvider, StyledEngineProvider } from '@mui/material/styles';
 
-import { AppBar, Tabs, Tab } from '@mui/material';
+import { AppBar, Tabs, Tab, CssBaseline } from '@mui/material';
 import Box from '@mui/material/Box';
 import IconButton from '@mui/material/IconButton';
 import Tooltip from '@mui/material/Tooltip';
@@ -19,6 +19,7 @@ import {
     type GenericAppProps,
     type GenericAppState,
     AdminConnection,
+    ScrollbarStyles,
 } from '@iobroker/gui-components';
 
 
@@ -44,6 +45,9 @@ import zhCnLang from './i18n/zh-cn.json';
 import type { SempAdapterConfig } from "./types";
 import LegacyMigrator from './MigrateData';
 
+function isModernTheme(theme: IobTheme): boolean {
+    return theme.name === 'modernLight' || theme.name === 'modernDark';
+}
 
 const styles: Record<string, any> = {
     tabContent: {
@@ -56,11 +60,14 @@ const styles: Record<string, any> = {
         height: 'calc(100% - 64px - 48px - 20px - 38px)',
         overflow: 'auto',
     },
+    tab: (theme: IobTheme): React.CSSProperties => ({
+        color: isModernTheme(theme) ? theme.palette.text.secondary : theme.palette.primary.contrastText,
+    }),
     selected: (theme: IobTheme): React.CSSProperties => ({
-        color: theme.palette.mode === 'dark' ? undefined : '#FFF !important',
+        color: isModernTheme(theme) ? theme.palette.primary.main : theme.palette.primary.contrastText,
     }),
     indicator: (theme: IobTheme): React.CSSProperties => ({
-        backgroundColor: theme.palette.mode === 'dark' ? theme.palette.secondary.main : '#FFF',
+        backgroundColor: isModernTheme(theme) ? theme.palette.primary.main : theme.palette.secondary.main,
     }),
 };
 
@@ -313,7 +320,11 @@ class App extends GenericApp<GenericAppProps, AppState> {
             return (
                 <StyledEngineProvider injectFirst>
                     <ThemeProvider theme={this.state.theme}>
-                        <Loader themeType={this.state.themeType} />
+                        <CssBaseline />
+                        <Loader
+                            themeType={this.state.themeType}
+                            backgroundColor={this.state.theme.palette.background.default}
+                        />
                     </ThemeProvider>
                 </StyledEngineProvider>
             );
@@ -322,6 +333,8 @@ class App extends GenericApp<GenericAppProps, AppState> {
         return (
             <StyledEngineProvider injectFirst>
                 <ThemeProvider theme={this.state.theme}>
+                    <CssBaseline />
+                    <ScrollbarStyles theme={this.state.theme} />
                     <div
                         className="App"
                         style={{
@@ -338,10 +351,13 @@ class App extends GenericApp<GenericAppProps, AppState> {
                             onChange={this.onUploadChange}
                         />
 
-                        <AppBar position="static">
-                            <Box display="flex" alignItems="center" justifyContent="space-between">
-
+                        <AppBar position="static" sx={{ flexDirection: 'row', alignItems: 'center' }}>
                             <Tabs
+                                sx={{
+                                    flexGrow: 1,
+                                    minWidth: 0,
+                                    '& .MuiTabs-indicator': styles.indicator(this.state.theme),
+                                }}
                                 indicatorColor="secondary"
                                 value={this.state.selectedTab || tabs[0].name}
                                 onChange={(_e, value) => {
@@ -350,12 +366,14 @@ class App extends GenericApp<GenericAppProps, AppState> {
                                 }}
                                 variant="scrollable"
                                 scrollButtons="auto"
-                                sx={{ '&.Mui-indicator': styles.indicator }}
                             >
                                 {tabs.map(tab => (
                                     <Tab
                                         value={tab.name}
-                                        sx={{ '&.Mui-selected': styles.selected }}
+                                        sx={{
+                                            ...styles.tab(this.state.theme),
+                                            '&.Mui-selected': styles.selected(this.state.theme),
+                                        }}
                                         label={
                                             tab.icon ? (
                                                 <>
@@ -395,7 +413,6 @@ class App extends GenericApp<GenericAppProps, AppState> {
                                     </IconButton>
                                 </Tooltip>
                             </Box>
-                        </Box>
                         </AppBar>
                         <div style={this.isIFrame ? styles.tabContentIFrame : styles.tabContent}>
                             {this.renderTab()}
