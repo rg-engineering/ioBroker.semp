@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "semp",
-    "version": "2.2.2",
+    "version": "2.2.3",
     "news": {
+      "2.2.3": {
+        "en": "issue #579: logging behavior for wallbox plug connected state changed",
+        "de": "Problem #579: Log-Verhalten für Wallbox-Stecker geändert",
+        "ru": "проблема #579: поведение при регистрации состояния подключения к розетке wallbox изменилось",
+        "pt": "problema #579: o registro do estado de conexão do plugue wallbox mudou",
+        "nl": "Probleem #579: het loggedrag voor de status van de aangesloten wallbox-stekker is gewijzigd",
+        "fr": "problème #579 : l'état de connexion de la prise murale a changé",
+        "it": "problema #579: modifica dello stato di registrazione di Wallbox Plug",
+        "es": "número #579: El estado de registro del enchufe de pared cambió",
+        "pl": "problem #579: zmieniono zachowanie rejestrowania stanu podłączenia wtyczki Wallbox",
+        "uk": "Проблема #579: поведінка журналювання для підключеного стану штекера wallbox змінилася",
+        "zh-cn": "问题 #579：墙盒插头连接状态的记录行为已更改"
+      },
       "2.2.2": {
         "en": "issue #492: remaining max energy must be type number\ndefault InterruptionsAllowed to false for new and existing devices (see issue #495)",
         "de": "Problem #492: Reststrom muss Typnummer sein\nStandard InterruptionsAllowed auf False für neue und alte Geräte (siehe Ausgabe #495)",
@@ -80,19 +93,6 @@
         "pl": "bug fix for issue # 451: device base ID is edytable now",
         "uk": "виправлення помилок для випуску #451: ідентифікатор бази даних пристрою редагується зараз",
         "zh-cn": "第451期错误修复: 设备基础ID现在可编辑"
-      },
-      "2.0.10": {
-        "en": "bug fix for issue #445: planning requests corrected",
-        "de": "fehlerbehebung für ausgabe #445: planungsanfragen korrigiert",
-        "ru": "исправление ошибок в выпуске #445: запросы на планирование исправлены",
-        "pt": "correção de bug para o problema #445: solicitações de planejamento corrigidas",
-        "nl": "bug fix voor probleem #445: correctie van planningsverzoeken",
-        "fr": "correction du bug pour le problème #445: correction des requêtes de planification",
-        "it": "bug fix per il problema #445: le richieste di pianificazione corrette",
-        "es": "bug fix for issue #445: planning requests corrected",
-        "pl": "bug fix for issue # 445: planowanie wniosków poprawionych",
-        "uk": "виправлення помилок для випуску #445: планування запитів, виправлених",
-        "zh-cn": "第445期的错误修正: 规划请求得到纠正"
       }
     },
     "titleLang": {

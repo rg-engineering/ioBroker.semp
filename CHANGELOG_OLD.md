@@ -1,4 +1,12 @@
 # Older changes
+## 2.1.0 (2026-09-08)
+* (René) semp protocol verifaction added
+* (René) added some additional verification checks for DeviceId and others 
+* (copilot) Adapter requires node.js >= 22 now
+* (René) dependencies updated
+
+
+
 ## 2.0.12 (2026-04-24)
 * (René) bug fix for issue #451: device base ID is editable now
 
